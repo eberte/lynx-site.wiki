@@ -4,7 +4,7 @@
 
 
 # Lifestyle:
-* Habitat(specify where they are located)
+* Habitat (specify where they are located)
 * Behavior
 * Food
 
